@@ -33,7 +33,7 @@ Note: The dough will triple in size during initial stretch-n-folds. You will nee
 | salt | 15g (about 1 Tbsp kosher) | 30g |
 | optional: active sourdough starter | 20g | 40g |
 
-### Dough development
+### Dough
 
 Dissolve the starter and yeast in the water. If you have an extra 15 minutes, let it sit until bubbly. If not, don't worry about it, this is Fool's Ciabatta.
 
@@ -45,8 +45,7 @@ Perform 3 stretch & folds to build more tension. You don't need to develop this 
 
 Set stretch&fold intervals so that the dough doubles in volume by the first round and triples in volume by the second round. For me this is about 1hr per stretch&fold in a 70-75F kitchen. It should be tripling in volume by the end if your kitchen is warm. If the kitchen is not warm enough, I make a little dough-sized steam room by sitting open cups of boiling water next to the dough container, and inverting a big tub/bowl over the entire affair.
 
-If there is room in the fridge, cover and store in the fridge for ideally 18 hours to develop additional flavor. No less than 8 hours. No more than 24 hours.
-If there is not room in the fridge ;( Give it more final proofing time.
+REFRIGERATION: If there is room in the fridge, cover and store in the fridge for ideally 18 hours to develop additional flavor. No less than 8 hours. No more than 24 hours. If there is not room in the fridge ;( Give it more final proofing time. Take it out of the fridge 2+ hours before final shaping to give it room to warm up again.
 
 Turn out dough onto a LARGE well floured surface (THE GLOOP WILL SPREAD). Split the dough into 1-3 pieces if using the 500g recipe, or 2-6 pieces if using the 1000g recipe.
 - Fewer loaves: this will make long, large loaves that are good for slicing and dipping to share with a group of friends.
