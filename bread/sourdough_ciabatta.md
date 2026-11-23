@@ -35,23 +35,26 @@ Note: The dough will triple in size during initial stretch-n-folds. You will nee
 
 ### Dough
 
-Dissolve the starter and yeast in the water. If you have an extra 15 minutes, let it sit until bubbly. If not, don't worry about it, this is Fool's Ciabatta.
+MIX IT
+- Dissolve the starter and yeast in the water. If you have an extra 15 minutes, let it sit until bubbly. If not, don't worry about it, this is Fool's Ciabatta.
+- Sift the salt into the flour. Combine into the wet ingredients. Stir until the dough comes together and some gluten strands develop.
+- Get a bowl of water to dip your hands in. You will need continuously wet hands and a wet bench scraper to get anywhere near this dough without turning your hands into sticky dough balls. I dip my hands between each time I touch the dough.
 
-Sift the salt into the flour. Combine into the wet ingredients. Stir until the dough comes together and some gluten strands develop.
+STRETCH 'N FOLD
+- Perform 3 stretch & folds to build more tension. You don't need to develop this stuff until it's perfectly round like country bread, it just needs to be coherent and not tear when you stretch it. 
+- Set stretch&fold intervals so that the dough doubles in volume by the first round and triples in volume by the second round. For me this is about 1hr per stretch&fold in a 70-75F kitchen. It should be tripling in volume by the end if your kitchen is warm. If the kitchen is not warm enough, I make a little dough-sized steam room by sitting open cups of boiling water next to the dough container, and inverting a big tub/bowl over the entire affair.
 
-Get a bowl of water to dip your hands in. You will need continuously wet hands and a wet bench scraper to get anywhere near this dough without turning your hands into sticky dough balls. I dip my hands between each time I touch the dough.
+REFRIGERATION
+- If there is room in the fridge, cover and store in the fridge for ideally 18 hours to develop additional flavor. No less than 8 hours. No more than 24 hours.
+- If there is not room in the fridge ;( you gotta experiment with the timing on your own.
+- Take it out of the fridge 2+ hours before final shaping to give it room to warm up again.
+- You can refrigerate either before or after the stretch 'n fold, whatever works better for your schedule.
 
-Perform 3 stretch & folds to build more tension. You don't need to develop this stuff until it's perfectly round like country bread, it just needs to be coherent and not tear when you stretch it. 
-
-Set stretch&fold intervals so that the dough doubles in volume by the first round and triples in volume by the second round. For me this is about 1hr per stretch&fold in a 70-75F kitchen. It should be tripling in volume by the end if your kitchen is warm. If the kitchen is not warm enough, I make a little dough-sized steam room by sitting open cups of boiling water next to the dough container, and inverting a big tub/bowl over the entire affair.
-
-REFRIGERATION: If there is room in the fridge, cover and store in the fridge for ideally 18 hours to develop additional flavor. No less than 8 hours. No more than 24 hours. If there is not room in the fridge ;( Give it more final proofing time. Take it out of the fridge 2+ hours before final shaping to give it room to warm up again.
-
-Turn out dough onto a LARGE well floured surface (THE GLOOP WILL SPREAD). Split the dough into 1-3 pieces if using the 500g recipe, or 2-6 pieces if using the 1000g recipe.
+SHAPING
+- Turn out dough onto a LARGE well floured surface (THE GLOOP WILL SPREAD). Split the dough into 1-3 pieces if using the 500g recipe, or 2-6 pieces if using the 1000g recipe.
 - Fewer loaves: this will make long, large loaves that are good for slicing and dipping to share with a group of friends.
 - More loaves: this will make more traditionally sized loaves that are great for a large sandwich.
-
-OPTIONAL: If you choose to counter proof the shaped dough for 1-2 more hours, cover it with something that won't stick to it, like mixing bowls. I prefer to skip this final proofing step for convenience because the gloop gets EVERYWHERE.
+- OPTIONAL: If you choose to counter proof the shaped dough for 1-2 more hours, cover it with something that won't stick to it, like mixing bowls. I prefer to skip this final proofing step for convenience because the gloop gets EVERYWHERE.
 
 ### Prep
 Preheat the oven to 500F. 
