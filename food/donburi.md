@@ -3,28 +3,44 @@ stuff to prep ahead and put on top of short-grain rice
 # [yaki imo](https://www.okonomikitchen.com/baked-japanese-sweet-potatoes-yaki-imo/) (baked japanese sweet potatoes)
 baked whole:
 - clean with tawashi, optionally drizzle with a bit of oil, wrap in aluminum foil. ok to wrap multiple potatoes in the same foil packet
-- for chestnutty flavor, bake 400F for 45-60 min
-- for a sweeter cake like potato, bake 325F for 70-90 min
+- for a creamy chestnut-like result, bake 400F for 45-60 min
+- for a sweeter cake-like result, bake 325F for 70-90 min
 - if prepping as a potluck dish or donburi topping, I cut them up into bite sized pieces and bake 400F for 30 min
 
-# [vegan unagi - eggplant kabayaki](https://www.okonomikitchen.com/vegan-unagi-don/)
+# vegan unagi - eggplant kabayaki
+
+## [yui kitchen recipe](https://www.yuijapanesekitchen.com/eggplant-unagi/)
+ingredients
+- 2-3 japanese eggplants (200-300g)
+- potato/corn starch
+- sauce: 2 Tbsp shoyu, 2 Tbsp mirin, 2 Tbsp sake, 1 Tbsp sugar
+
+instructions
+- cut off stems and peel a few strips of skin from each eggplant, leaving some skin intact
+- steam 8-10 min or microwave 3 min until tender
+- butterfly slice lengthwise and score the flesh with a fork
+- coat both sides w/ starch
+- fry over medium heat until browned on both sides
+- add the sauce & simmer until glazed/coated
+- serve over warm steamed rice and top with shredded nori and white sesame seeds
+
+## [okonomi kitchen recipe](https://www.okonomikitchen.com/vegan-unagi-don/)
 ingredients
 - 3 Japanese eggplants or 2 Chinese eggplants
-- potato starch for dusting
+- potato starch
 - kabayaki sauce (DIY: 3 Tbsp each of sake, mirin, cane sugar, Japanese shoyu. plus 1/2 tsp kombu dashi powder)
 
-basic version
+instructions
 - cut the tops off the eggplants and poke little holes all over to prevent them from exploding
-- you can precook in a variety of ways: steaming (2.5 min each side), microwave (1.5 min each side), or roasting (350F, 15 min each side)
-- butterfly slice halfway open without cutting all the way through
+- you can precook by steaming (3-5 min each side), microwaving (1.5 min each side), or braising
+- butterfly slice halfway open without cutting all the way through. make little horizontal cuts before frying so the sauce can soak in.
 - lightly dust with potato starch and fry 2-3 min each side medium heat in oil
 - add the sauce to the pan, swirling until the sauce is reduced and glazed
+- optionally serve on top of nori for extra flavor/texture
 
-fancy optional bonus steps
-- you can remove the skin if you don't like it
-- make little horizontal cuts before frying to make it resemble an eel more
-- blowtorch the eggplant for extra char
-- serve on top of nori for extra flavor/texture
+### dev notes
+- the soy sauce burns very easily in a cast iron
+- roasting precook left it too dry. steam or braise next time
 
 # [sunomono with wakame](https://www.okonomikitchen.com/cucumber-wakame-salad/)
 ingredients
