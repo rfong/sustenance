@@ -18,6 +18,7 @@ ingredients
 - 500g / 1.1lb udon noodles (frozen is better than dried)
 - cooking oil, salt, pepper
 
+sauce
 - seasoning option A: 1/2 tsp kombu dashi powder, 2 Tbsp soy sauce, 1 Tbsp sake, 1 tsp mirin or a pinch of sugar
 - seasoning option B: 3 Tbsp mentsuyu, 1 tsp soy sauce
 
