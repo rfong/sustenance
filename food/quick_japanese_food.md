@@ -1,11 +1,32 @@
-stuff to prep ahead and put on top of short-grain rice
-
 # [yaki imo](https://www.okonomikitchen.com/baked-japanese-sweet-potatoes-yaki-imo/) (baked japanese sweet potatoes)
 baked whole:
 - clean with tawashi, optionally drizzle with a bit of oil, wrap in aluminum foil. ok to wrap multiple potatoes in the same foil packet
 - for a creamy chestnut-like result, bake 400F for 45-60 min
 - for a sweeter cake-like result, bake 325F for 70-90 min
 - if prepping as a potluck dish or donburi topping, I cut them up into bite sized pieces and bake 400F for 30 min
+
+# yaki udon
+
+## [just one cookbook recipe](https://www.justonecookbook.com/yaki-udon/)
+ingredients
+- 1/2 yellow onion, sliced
+- 2-3 leaves green cabbage
+- 2" carrot, julienned
+- 2 shiitake mushrooms, fresh or rehydrated
+- 2 green onions
+- 6oz protein
+- 500g / 1.1lb udon noodles (frozen is better than dried)
+- cooking oil, salt, pepper
+
+- seasoning option A: 1/2 tsp kombu dashi powder, 2 Tbsp soy sauce, 1 Tbsp sake, 1 tsp mirin or a pinch of sugar
+- seasoning option B: 3 Tbsp mentsuyu, 1 tsp soy sauce
+
+instructions
+- prep the vegetables and protein into bite size pieces or smaller
+- rehydrate the udon
+- stirfry the protein & onion with a hefty pinch of salt & pepper, then add the veggies and steam 3 min until slightly wilted
+- increase to medium-high heat, add udon, add sauce
+- serve with pickled ginger
 
 # vegan unagi - eggplant kabayaki
 
