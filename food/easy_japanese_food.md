@@ -46,23 +46,8 @@ instructions
 - add the sauce & simmer until glazed/coated
 - serve over warm steamed rice and top with shredded nori and white sesame seeds
 
-## [okonomi kitchen recipe](https://www.okonomikitchen.com/vegan-unagi-don/)
-ingredients
-- 3 Japanese eggplants or 2 Chinese eggplants
-- potato starch
-- kabayaki sauce (DIY: 3 Tbsp each of sake, mirin, cane sugar, Japanese shoyu. plus 1/2 tsp kombu dashi powder)
-
-instructions
-- cut the tops off the eggplants and poke little holes all over to prevent them from exploding
-- you can precook by steaming (3-5 min each side), microwaving (1.5 min each side), or braising
-- butterfly slice halfway open without cutting all the way through. make little horizontal cuts before frying so the sauce can soak in.
-- lightly dust with potato starch and fry 2-3 min each side medium heat in oil
-- add the sauce to the pan, swirling until the sauce is reduced and glazed
-- optionally serve on top of nori for extra flavor/texture
-
-### dev notes
-- the soy sauce burns very easily in a cast iron
-- roasting precook left it too dry. steam or braise next time
+dev notes
+- the [okonomi kitchen recipe](https://www.okonomikitchen.com/vegan-unagi-don/) didn't work out for me because the roasting precook left it dry; try braising all in one pan next time. also note that soy sauce burns very easily in a cast iron
 
 # [sunomono with wakame](https://www.okonomikitchen.com/cucumber-wakame-salad/)
 ingredients
